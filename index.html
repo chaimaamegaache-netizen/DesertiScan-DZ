@@ -3,113 +3,164 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="DésertiScan DZ : découvrir la steppe algérienne, comprendre ses écosystèmes et explorer la désertification.">
-  <title>DésertiScan DZ | La steppe algérienne</title>
+  <meta name="description" content="DésertiScan DZ : comprendre la steppe algérienne, ses écosystèmes, les menaces et les solutions face à la désertification.">
+  <meta name="theme-color" content="#173d32">
+  <title>DésertiScan DZ | Comprendre et préserver la steppe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#accueil" aria-label="DésertiScan DZ, accueil">
-      <span class="brand-mark">DZ</span>
-      <span>DésertiScan <b>DZ</b></span>
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-    <nav id="mainNav">
-      <a href="#accueil" class="active">Accueil</a>
-      <a href="#presentation">Présentation</a>
-      <a href="#climat">Climat & sols</a>
-      <a href="#biodiversite">Biodiversité</a>
-      <a href="#menaces">Menaces</a>
-      <a href="#solutions">Solutions</a>
-      <a href="#galerie">Galerie & Quiz</a>
-      <a href="#simulation">Simulation</a>
-    </nav>
-  </header>
+<header class="site-header">
+  <a class="brand" href="#accueil" aria-label="DésertiScan DZ - accueil">
+    <span class="brand-mark">D<span>+</span></span>
+    <span><strong>DésertiScan</strong><small>DZ · Écologie des steppes</small></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <nav id="mainNav">
+    <a href="#presentation">La steppe</a><a href="#ecosysteme">Écosystème</a>
+    <a href="#menaces">Menaces</a><a href="#solutions">Solutions</a>
+    <a href="#galerie">Galerie</a><a href="#quiz">Quiz</a>
+    <a class="nav-cta" href="#simulation">Simulation ↗</a>
+  </nav>
+</header>
 
-  <main>
-    <section class="hero" id="accueil">
-      <div class="hero-overlay"></div>
-      <div class="hero-content">
-        <p class="eyebrow">ÉCOLOGIE DES ZONES ARIDES ET SEMI-ARIDES</p>
-        <h1>La steppe algérienne<br><span>un écosystème à préserver</span></h1>
-        <p class="hero-text">Découvrir la richesse des milieux steppiques, comprendre les facteurs de dégradation et explorer les voies de leur préservation.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#presentation">Explorer la steppe</a>
-          <a class="btn btn-outline" href="#simulation">Découvrir la simulation</a>
-        </div>
-      </div>
-      <div class="hero-note">DÉCOUVRIR · COMPRENDRE · PROTÉGER</div>
-    </section>
+<main>
+<section class="hero" id="accueil">
+  <div class="hero-overlay"></div>
+  <div class="hero-content wrap">
+    <span class="eyebrow light">ÉCOLOGIE · ALGÉRIE · ZONES ARIDES ET SEMI-ARIDES</span>
+    <h1>La steppe algérienne,<br><em>un équilibre à préserver.</em></h1>
+    <p>Explorer les écosystèmes steppiques, comprendre les facteurs de dégradation et découvrir des pistes pour une gestion durable des territoires.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="#presentation">Explorer le projet <span>→</span></a><a class="text-link light-link" href="#simulation">Tester la simulation ↗</a></div>
+    <div class="hero-note"><span class="pulse"></span> Projet pédagogique de sensibilisation écologique</div>
+  </div>
+  <div class="hero-bottom wrap"><span>01 / 08</span><span>STEPPE ALGÉRIENNE</span><span>COMPRENDRE · AGIR · PRÉSERVER</span></div>
+</section>
 
-    <section class="intro section" id="presentation">
-      <div class="section-heading">
-        <p class="eyebrow">NOTRE THÉMATIQUE</p>
-        <h2>Comprendre la steppe algérienne</h2>
-        <p>Un espace de transition écologique, marqué par des conditions climatiques contraignantes et une biodiversité adaptée.</p>
-      </div>
-      <div class="intro-grid">
-        <article class="intro-card">
-          <span class="card-number">01</span>
-          <h3>Un milieu spécifique</h3>
-          <p>La steppe se caractérise par une végétation généralement ouverte et des conditions hydriques limitées.</p>
-        </article>
-        <article class="intro-card">
-          <span class="card-number">02</span>
-          <h3>Un équilibre fragile</h3>
-          <p>Le fonctionnement de cet écosystème dépend des interactions entre climat, sol, végétation, animaux et activités humaines.</p>
-        </article>
-        <article class="intro-card">
-          <span class="card-number">03</span>
-          <h3>Un patrimoine à protéger</h3>
-          <p>La connaissance écologique et le suivi des changements sont essentiels pour orienter les actions de conservation.</p>
-        </article>
-      </div>
-    </section>
+<section class="intro section wrap" id="presentation">
+  <div class="section-kicker">01 — PRÉSENTATION</div>
+  <div class="intro-grid">
+    <div><h2>Un territoire de transition,<br><em>riche mais fragile.</em></h2></div>
+    <div class="intro-copy"><p>La steppe algérienne forme une vaste zone de transition entre les régions telliennes plus humides au nord et les espaces sahariens au sud. Elle se caractérise par un climat marqué par l'irrégularité des précipitations, une végétation adaptée à la sécheresse et des activités pastorales importantes.</p><p>Ces milieux jouent un rôle écologique et socio-économique essentiel : ils abritent une biodiversité adaptée aux contraintes climatiques et soutiennent notamment l'élevage extensif.</p></div>
+  </div>
+  <div class="stat-row">
+    <article><strong>Aridité</strong><span>Pluviométrie faible et irrégulière</span></article>
+    <article><strong>Pastoralisme</strong><span>Activité traditionnelle majeure</span></article>
+    <article><strong>Fragilité</strong><span>Équilibres sensibles aux pressions</span></article>
+    <article><strong>Résilience</strong><span>Restauration possible avec une gestion adaptée</span></article>
+  </div>
+</section>
 
-    <section class="topics section">
-      <div class="section-heading">
-        <p class="eyebrow">EXPLORER LE SITE</p>
-        <h2>Les grands axes du projet</h2>
-        <p>Parcourez les thèmes qui permettent de mieux connaître les écosystèmes steppiques.</p>
-      </div>
-      <div class="topic-grid">
-        <a class="topic-card" href="#climat"><span>01</span><h3>Climat et sols</h3><p>Précipitations, températures, sécheresse et propriétés des sols.</p><b>Explorer →</b></a>
-        <a class="topic-card" href="#biodiversite"><span>02</span><h3>Biodiversité</h3><p>Végétation steppique, faune et adaptations écologiques.</p><b>Explorer →</b></a>
-        <a class="topic-card" href="#menaces"><span>03</span><h3>Menaces</h3><p>Surpâturage, érosion, sécheresse et dégradation des terres.</p><b>Explorer →</b></a>
-        <a class="topic-card" href="#solutions"><span>04</span><h3>Solutions</h3><p>Gestion durable, restauration et protection des ressources.</p><b>Explorer →</b></a>
-      </div>
-    </section>
+<section class="ecosystem section" id="ecosysteme">
+ <div class="wrap">
+  <div class="section-kicker">02 — CLIMAT, SOLS & BIODIVERSITÉ</div>
+  <div class="section-heading"><h2>Comprendre le fonctionnement<br><em>de l'écosystème.</em></h2><p>Le climat, le sol, la végétation et les usages humains interagissent. Une modification durable de l'un de ces éléments peut affecter l'ensemble du système.</p></div>
+  <div class="feature-grid">
+    <article class="feature-card"><div class="feature-icon">☀</div><h3>Climat</h3><p>Les précipitations sont généralement faibles et variables d'une année à l'autre. Les périodes sèches et les températures élevées peuvent limiter la croissance végétale.</p><span class="tag">Contrainte climatique</span></article>
+    <article class="feature-card"><div class="feature-icon">⌁</div><h3>Sols</h3><p>Les sols steppiques sont diversifiés et parfois peu profonds ou sensibles à l'érosion. La perte du couvert végétal peut augmenter leur exposition au ruissellement et au vent.</p><span class="tag">Support de la végétation</span></article>
+    <article class="feature-card"><div class="feature-icon">❋</div><h3>Végétation</h3><p>Des espèces adaptées à la sécheresse, comme l'alfa et l'armoise, contribuent à la couverture du sol et au fonctionnement des parcours.</p><span class="tag">Adaptation écologique</span></article>
+  </div>
+  <div class="species-band">
+    <div><span class="eyebrow">EXEMPLES D'ESPÈCES</span><h3>Une biodiversité adaptée<br>aux conditions steppiques.</h3><p>La composition floristique varie selon les sols, l'altitude, les précipitations et les usages du territoire.</p></div>
+    <div class="species-list">
+      <div><b>Stipa tenacissima</b><span>Alfa · graminée pérenne</span></div>
+      <div><b>Artemisia herba-alba</b><span>Armoise blanche · sous-arbrisseau</span></div>
+      <div><b>Lygeum spartum</b><span>Sparte · graminée vivace</span></div>
+      <div><b>Retama raetam</b><span>Retam · arbuste des milieux arides</span></div>
+    </div>
+  </div>
+ </div>
+</section>
 
-    <section class="feature" id="simulation">
-      <div class="feature-copy">
-        <p class="eyebrow">OUTIL SCIENTIFIQUE</p>
-        <h2>Observer des scénarios de dégradation</h2>
-        <p>Le projet prévoit un modèle de simulation pédagogique pour explorer comment certains facteurs — climat, couverture végétale et pression pastorale — peuvent influencer l'état d'un milieu steppique.</p>
-        <p class="disclaimer">Les simulations seront présentées comme des scénarios exploratoires. Elles ne constitueront pas des mesures officielles ni des prévisions validées sans données et calibration scientifiques.</p>
-        <a class="btn btn-light" href="#simulation-details">À propos du modèle</a>
-      </div>
-      <div class="feature-visual" aria-label="Illustration schématique de la steppe">
-        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
-        <div class="grass grass-one"></div><div class="grass grass-two"></div><div class="grass grass-three"></div>
-        <div class="visual-label">STEPPE ALGÉRIENNE</div>
-      </div>
-    </section>
+<section class="threats section wrap" id="menaces">
+  <div class="section-kicker">03 — PRESSIONS ET DÉGRADATION</div>
+  <div class="section-heading"><h2>Quand les pressions<br><em>dépassent la capacité de résilience.</em></h2><p>La désertification est un processus complexe de dégradation des terres dans les zones arides, semi-arides et subhumides sèches. Elle résulte de facteurs climatiques et d'activités humaines.</p></div>
+  <div class="threat-grid">
+    <article class="threat-card"><span class="number">01</span><h3>Sécheresse prolongée</h3><p>La diminution ou l'irrégularité des pluies peut réduire la production végétale et fragiliser les parcours.</p></article>
+    <article class="threat-card"><span class="number">02</span><h3>Pression pastorale</h3><p>Une charge animale supérieure à la capacité de régénération du parcours peut réduire le couvert végétal.</p></article>
+    <article class="threat-card"><span class="number">03</span><h3>Érosion des sols</h3><p>Le vent et l'eau peuvent déplacer les particules du sol, surtout lorsque sa surface est peu protégée.</p></article>
+    <article class="threat-card"><span class="number">04</span><h3>Usages inadaptés</h3><p>Le défrichement, certaines pratiques agricoles et la mauvaise gestion des ressources accentuent la vulnérabilité.</p></article>
+  </div>
+  <div class="notice"><strong>À retenir</strong><p>La sécheresse est un phénomène climatique. La désertification désigne une dégradation durable des terres. Les deux notions sont liées, mais elles ne sont pas synonymes.</p></div>
+</section>
 
-    <section class="section mini-sections">
-      <div class="mini" id="climat"><span>☀</span><div><h3>Climat et sols</h3><p>Les conditions climatiques et édaphiques influencent la disponibilité en eau et la dynamique de la végétation.</p></div></div>
-      <div class="mini" id="biodiversite"><span>♧</span><div><h3>Biodiversité</h3><p>Les espèces végétales et animales présentent des adaptations aux contraintes des milieux arides et semi-arides.</p></div></div>
-      <div class="mini" id="menaces"><span>!</span><div><h3>Menaces</h3><p>Plusieurs facteurs naturels et anthropiques peuvent contribuer à la fragilisation des écosystèmes steppiques.</p></div></div>
-      <div class="mini" id="solutions"><span>✓</span><div><h3>Solutions</h3><p>La gestion raisonnée des parcours et la restauration écologique font partie des pistes à étudier.</p></div></div>
-      <div class="mini" id="galerie"><span>▧</span><div><h3>Galerie & Quiz</h3><p>Une galerie de terrain et un quiz pédagogique seront ajoutés dans une prochaine version.</p></div></div>
-      <div class="mini" id="simulation-details"><span>⌁</span><div><h3>Simulation</h3><p>Le module de simulation sera développé et documenté séparément, avec des paramètres et hypothèses explicités.</p></div></div>
-    </section>
-  </main>
+<section class="solutions section" id="solutions">
+ <div class="wrap">
+  <div class="section-kicker">04 — PRÉVENTION ET RESTAURATION</div>
+  <div class="section-heading"><h2>Des solutions fondées<br><em>sur la gestion durable.</em></h2><p>La restauration écologique demande un diagnostic local, la participation des populations et un suivi sur plusieurs années.</p></div>
+  <div class="solution-list">
+    <article><span>01</span><div><h3>Gestion raisonnée des parcours</h3><p>Adapter la pression pastorale à la capacité de charge et organiser des périodes de repos pour favoriser la régénération.</p></div><b>↗</b></article>
+    <article><span>02</span><div><h3>Restauration de la végétation locale</h3><p>Favoriser les espèces autochtones adaptées au milieu et choisir les interventions selon les conditions écologiques du site.</p></div><b>↗</b></article>
+    <article><span>03</span><div><h3>Protection des sols et de l'eau</h3><p>Limiter l'érosion, préserver les sols et améliorer la gestion de l'eau à l'échelle du bassin versant.</p></div><b>↗</b></article>
+    <article><span>04</span><div><h3>Suivi écologique</h3><p>Suivre le couvert végétal, la diversité floristique, l'état du sol et les usages pour évaluer les changements.</p></div><b>↗</b></article>
+  </div>
+ </div>
+</section>
 
-  <footer>
-    <div class="footer-brand">DésertiScan <b>DZ</b></div>
-    <p>Projet pédagogique en écologie des zones arides et semi-arides.</p>
-    <small>© 2026 DésertiScan DZ — Version initiale de la page d'accueil.</small>
-  </footer>
-  <script src="script.js"></script>
+<section class="gallery section wrap" id="galerie">
+ <div class="section-kicker">05 — GALERIE VISUELLE</div>
+ <div class="section-heading"><h2>Observer les paysages<br><em>de la steppe.</em></h2><p>Quelques illustrations des composantes des milieux steppiques. Les images de cette version sont des illustrations vectorielles locales.</p></div>
+ <div class="gallery-grid">
+   <figure class="gallery-large"><img src="assets/steppe.svg" alt="Illustration d'un paysage steppique algérien"><figcaption><b>Paysage steppique</b><span>Milieu ouvert · végétation clairsemée</span></figcaption></figure>
+   <figure><img src="assets/alfa.svg" alt="Illustration botanique de l'alfa"><figcaption><b>Stipa tenacissima</b><span>Alfa</span></figcaption></figure>
+   <figure><img src="assets/soil.svg" alt="Illustration de couches de sol"><figcaption><b>Sol et érosion</b><span>Un sol à protéger</span></figcaption></figure>
+ </div>
+</section>
+
+<section class="quiz-section section" id="quiz">
+ <div class="wrap quiz-layout">
+  <div><div class="section-kicker">06 — TESTER SES CONNAISSANCES</div><h2>Le mini-quiz<br><em>DésertiScan.</em></h2><p>Répondez aux questions pour vérifier votre compréhension des écosystèmes steppiques et de la désertification.</p><div class="quiz-meta"><span>05 questions</span><span>·</span><span>Correction immédiate</span></div></div>
+  <div class="quiz-panel" id="quizPanel">
+   <div class="quiz-top"><span id="quizProgress">QUESTION 1 / 5</span><span id="quizScoreLabel">0 POINT</span></div>
+   <div class="progress"><span id="quizProgressBar"></span></div>
+   <h3 id="questionText">Chargement du quiz…</h3>
+   <div id="answers" class="answers"></div>
+   <p id="feedback" class="feedback" aria-live="polite"></p>
+   <div class="quiz-controls"><button class="btn btn-dark" id="nextQuestion" disabled>Question suivante →</button><button class="restart-link" id="restartQuiz">Recommencer</button></div>
+  </div>
+ </div>
+</section>
+
+<section class="simulation section wrap" id="simulation">
+ <div class="section-kicker">07 — LABORATOIRE PÉDAGOGIQUE</div>
+ <div class="simulation-heading"><div><h2>Simuler l'évolution<br><em>d'un parcours.</em></h2><p>Modifiez les facteurs ci-dessous et observez leur effet dans un modèle pédagogique simplifié.</p></div><div class="model-label">MODÈLE EXPLORATOIRE · NON PRÉDICTIF</div></div>
+ <div class="sim-layout">
+  <div class="sim-controls">
+   <label for="drought">Intensité de la sécheresse <output id="droughtValue">40 %</output></label><input type="range" id="drought" min="0" max="100" value="40">
+   <label for="grazing">Pression du pâturage <output id="grazingValue">35 %</output></label><input type="range" id="grazing" min="0" max="100" value="35">
+   <label for="vegetation">Couvert végétal initial <output id="vegetationValue">65 %</output></label><input type="range" id="vegetation" min="0" max="100" value="65">
+   <button class="btn btn-primary full-btn" id="resetSimulation">Réinitialiser les paramètres ↺</button>
+  </div>
+  <div class="sim-result">
+   <div class="result-head"><span>INDICE PÉDAGOGIQUE DE VULNÉRABILITÉ</span><span class="info-dot" title="Indice calculé à partir des curseurs, non issu de mesures de terrain.">i</span></div>
+   <div class="result-number"><strong id="vulnerability">—</strong><span>/ 100</span></div>
+   <div class="meter"><span id="meterFill"></span></div>
+   <h3 id="riskTitle">Analyse en cours</h3><p id="riskText">Ajustez les paramètres pour observer le résultat.</p>
+   <div class="result-foot"><span>Couvert végétal estimé dans le modèle</span><strong id="coverEstimate">— %</strong></div>
+  </div>
+ </div>
+ <p class="method-note"><strong>Méthodologie :</strong> les valeurs et coefficients de cette simulation sont hypothétiques et servent uniquement à illustrer des relations possibles entre facteurs. Ce résultat ne constitue ni une mesure réelle, ni une carte officielle, ni une prévision de la désertification. Une application scientifique nécessite des données locales, une calibration et une validation sur le terrain.</p>
+</section>
+
+<section class="regions section">
+ <div class="wrap region-inner"><div><div class="section-kicker">08 — TERRITOIRES D'ÉTUDE</div><h2>Des contextes locaux<br><em>à analyser séparément.</em></h2><p>Les milieux steppiques ne sont pas homogènes. Toute étude doit tenir compte des caractéristiques locales du climat, du sol, de la végétation et des usages.</p></div>
+ <div class="region-chips"><span>Djelfa</span><span>Laghouat</span><span>Naâma</span><span>Hauts Plateaux</span><span>Zones steppiques de Batna</span></div></div>
+</section>
+
+<section class="sources section wrap" id="references">
+ <div class="section-kicker">POUR ALLER PLUS LOIN</div><h2>Références et <em>ressources.</em></h2>
+ <div class="source-list">
+  <a href="https://www.unccd.int/" target="_blank" rel="noopener">Convention des Nations Unies sur la lutte contre la désertification <span>↗</span></a>
+  <a href="https://www.fao.org/" target="_blank" rel="noopener">Organisation des Nations Unies pour l'alimentation et l'agriculture (FAO) <span>↗</span></a>
+  <a href="https://www.ipcc.ch/" target="_blank" rel="noopener">Groupe d'experts intergouvernemental sur l'évolution du climat (GIEC) <span>↗</span></a>
+ </div>
+ <p class="source-disclaimer">Les ressources ci-dessus sont des portails institutionnels généraux. Les données quantitatives propres à chaque wilaya doivent être ajoutées avec leurs références précises.</p>
+</section>
+</main>
+
+<footer><div class="wrap footer-inner"><a class="brand footer-brand" href="#accueil"><span class="brand-mark">D<span>+</span></span><span><strong>DésertiScan DZ</strong><small>Comprendre pour préserver.</small></span></a><p>Projet pédagogique · Master Écologie des Zones Arides et Semi-Arides</p><a href="#accueil">Retour en haut ↑</a></div></footer>
+<script src="script.js"></script>
 </body>
 </html>
