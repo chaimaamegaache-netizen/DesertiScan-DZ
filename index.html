@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DésertiScan DZ : découvrir la steppe algérienne, comprendre ses écosystèmes et explorer la désertification.">
+  <title>DésertiScan DZ | La steppe algérienne</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="DésertiScan DZ, accueil">
+      <span class="brand-mark">DZ</span>
+      <span>DésertiScan <b>DZ</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#accueil" class="active">Accueil</a>
+      <a href="#presentation">Présentation</a>
+      <a href="#climat">Climat & sols</a>
+      <a href="#biodiversite">Biodiversité</a>
+      <a href="#menaces">Menaces</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#galerie">Galerie & Quiz</a>
+      <a href="#simulation">Simulation</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">ÉCOLOGIE DES ZONES ARIDES ET SEMI-ARIDES</p>
+        <h1>La steppe algérienne<br><span>un écosystème à préserver</span></h1>
+        <p class="hero-text">Découvrir la richesse des milieux steppiques, comprendre les facteurs de dégradation et explorer les voies de leur préservation.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#presentation">Explorer la steppe</a>
+          <a class="btn btn-outline" href="#simulation">Découvrir la simulation</a>
+        </div>
+      </div>
+      <div class="hero-note">DÉCOUVRIR · COMPRENDRE · PROTÉGER</div>
+    </section>
+
+    <section class="intro section" id="presentation">
+      <div class="section-heading">
+        <p class="eyebrow">NOTRE THÉMATIQUE</p>
+        <h2>Comprendre la steppe algérienne</h2>
+        <p>Un espace de transition écologique, marqué par des conditions climatiques contraignantes et une biodiversité adaptée.</p>
+      </div>
+      <div class="intro-grid">
+        <article class="intro-card">
+          <span class="card-number">01</span>
+          <h3>Un milieu spécifique</h3>
+          <p>La steppe se caractérise par une végétation généralement ouverte et des conditions hydriques limitées.</p>
+        </article>
+        <article class="intro-card">
+          <span class="card-number">02</span>
+          <h3>Un équilibre fragile</h3>
+          <p>Le fonctionnement de cet écosystème dépend des interactions entre climat, sol, végétation, animaux et activités humaines.</p>
+        </article>
+        <article class="intro-card">
+          <span class="card-number">03</span>
+          <h3>Un patrimoine à protéger</h3>
+          <p>La connaissance écologique et le suivi des changements sont essentiels pour orienter les actions de conservation.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="topics section">
+      <div class="section-heading">
+        <p class="eyebrow">EXPLORER LE SITE</p>
+        <h2>Les grands axes du projet</h2>
+        <p>Parcourez les thèmes qui permettent de mieux connaître les écosystèmes steppiques.</p>
+      </div>
+      <div class="topic-grid">
+        <a class="topic-card" href="#climat"><span>01</span><h3>Climat et sols</h3><p>Précipitations, températures, sécheresse et propriétés des sols.</p><b>Explorer →</b></a>
+        <a class="topic-card" href="#biodiversite"><span>02</span><h3>Biodiversité</h3><p>Végétation steppique, faune et adaptations écologiques.</p><b>Explorer →</b></a>
+        <a class="topic-card" href="#menaces"><span>03</span><h3>Menaces</h3><p>Surpâturage, érosion, sécheresse et dégradation des terres.</p><b>Explorer →</b></a>
+        <a class="topic-card" href="#solutions"><span>04</span><h3>Solutions</h3><p>Gestion durable, restauration et protection des ressources.</p><b>Explorer →</b></a>
+      </div>
+    </section>
+
+    <section class="feature" id="simulation">
+      <div class="feature-copy">
+        <p class="eyebrow">OUTIL SCIENTIFIQUE</p>
+        <h2>Observer des scénarios de dégradation</h2>
+        <p>Le projet prévoit un modèle de simulation pédagogique pour explorer comment certains facteurs — climat, couverture végétale et pression pastorale — peuvent influencer l'état d'un milieu steppique.</p>
+        <p class="disclaimer">Les simulations seront présentées comme des scénarios exploratoires. Elles ne constitueront pas des mesures officielles ni des prévisions validées sans données et calibration scientifiques.</p>
+        <a class="btn btn-light" href="#simulation-details">À propos du modèle</a>
+      </div>
+      <div class="feature-visual" aria-label="Illustration schématique de la steppe">
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="grass grass-one"></div><div class="grass grass-two"></div><div class="grass grass-three"></div>
+        <div class="visual-label">STEPPE ALGÉRIENNE</div>
+      </div>
+    </section>
+
+    <section class="section mini-sections">
+      <div class="mini" id="climat"><span>☀</span><div><h3>Climat et sols</h3><p>Les conditions climatiques et édaphiques influencent la disponibilité en eau et la dynamique de la végétation.</p></div></div>
+      <div class="mini" id="biodiversite"><span>♧</span><div><h3>Biodiversité</h3><p>Les espèces végétales et animales présentent des adaptations aux contraintes des milieux arides et semi-arides.</p></div></div>
+      <div class="mini" id="menaces"><span>!</span><div><h3>Menaces</h3><p>Plusieurs facteurs naturels et anthropiques peuvent contribuer à la fragilisation des écosystèmes steppiques.</p></div></div>
+      <div class="mini" id="solutions"><span>✓</span><div><h3>Solutions</h3><p>La gestion raisonnée des parcours et la restauration écologique font partie des pistes à étudier.</p></div></div>
+      <div class="mini" id="galerie"><span>▧</span><div><h3>Galerie & Quiz</h3><p>Une galerie de terrain et un quiz pédagogique seront ajoutés dans une prochaine version.</p></div></div>
+      <div class="mini" id="simulation-details"><span>⌁</span><div><h3>Simulation</h3><p>Le module de simulation sera développé et documenté séparément, avec des paramètres et hypothèses explicités.</p></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">DésertiScan <b>DZ</b></div>
+    <p>Projet pédagogique en écologie des zones arides et semi-arides.</p>
+    <small>© 2026 DésertiScan DZ — Version initiale de la page d'accueil.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
